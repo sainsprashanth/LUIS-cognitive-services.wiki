@@ -3,3 +3,4 @@ This LUIS app is to check the intent of the user, whether it is to find the Info
 
 There are two intends 1. ApplyForJob 2. GetJobInformation
 
+![](https://github.com/sainsprashanth/LUIS-cognitive-services/blob/master/ApplyforJob.PNG?raw=true)
