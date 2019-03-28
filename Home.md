@@ -1,0 +1,5 @@
+Welcome to the LUIS-cognitive-services wiki!
+This LUIS app is to check the intent of the user, whether it is to find the Information of a Job or to Apply for a Job.
+
+There are two intends 1. ApplyForJob 2. GetJobInformation
+
